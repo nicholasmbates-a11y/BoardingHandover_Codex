@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#17211b">
+    <title>Boarding House Local Tool</title>
+    <link rel="stylesheet" href="style.css?v=14">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Offline Boarding House Tool</p>
+        <h1 id="houseTitle">Boarding House</h1>
+      </div>
+      <div class="header-actions">
+        <label class="staff-picker">
+          <span>Staff</span>
+          <select id="activeStaff"></select>
+        </label>
+        <button class="icon-button" id="themeToggle" type="button" title="Toggle evening duty mode" aria-label="Toggle evening duty mode">◐</button>
+      </div>
+    </header>
+
+    <nav class="tabs" id="mainNav" aria-label="Main navigation"></nav>
+
+    <main id="app" tabindex="-1"></main>
+
+    <button class="quick-add-fab" id="quickAddButton" type="button">Quick Add</button>
+
+    <dialog id="entryDialog" class="modal">
+      <form id="entryForm" method="dialog">
+        <div class="modal-head">
+          <div>
+            <p class="eyebrow" id="dialogKicker">New entry</p>
+            <h2 id="dialogTitle">Quick Add</h2>
+          </div>
+          <button class="icon-button" data-dialog-close type="button" aria-label="Close">×</button>
+        </div>
+        <div id="dialogFields" class="form-grid"></div>
+        <div class="modal-actions">
+          <button class="secondary" data-dialog-close type="button">Cancel</button>
+          <button class="primary" id="dialogSave" value="default" type="submit">Save</button>
+        </div>
+      </form>
+    </dialog>
+
+    <template id="emptyStateTemplate">
+      <div class="empty-state">
+        <strong>No entries yet</strong>
+        <span>Add one with Quick Add or the section controls.</span>
+      </div>
+    </template>
+
+    <script src="app.js?v=14"></script>
+  </body>
+</html>
